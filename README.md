@@ -190,7 +190,7 @@ This project is licensed under the MIT License — feel free to use, modify, and
 ## 🙋 Author
 
 **Kavya**
-- GitHub: [@YOUR_USERNAME](https://github.com/Kavya649)
+- GitHub: [@Kavya649](https://github.com/Kavya649)
 
 ---
 
