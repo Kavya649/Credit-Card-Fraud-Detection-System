@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environments — NEVER upload these
+venv/
+env/
+.env/
+.venv/
+ENV/
+
+# Dataset — too large for GitHub (download from Kaggle)
+creditcard.csv
+
+# Streamlit cache
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Output files (optional — remove lines below if you want to include them)
+*.pdf
+*.xlsx
+fraud_predictions.csv
