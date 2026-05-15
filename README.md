@@ -155,10 +155,13 @@ We prioritize **Recall** and **ROC-AUC** over accuracy for fraud detection:
 
 ### Dashboard
 <img width="1873" height="873" alt="image" src="https://github.com/user-attachments/assets/f410f47c-24b8-4d7b-ae58-161b4ca8f3a6" />
+
 ### Single Transaction
 <img width="1535" height="762" alt="image" src="https://github.com/user-attachments/assets/8b61e981-0376-429f-ab29-e472501b2581" />
-### Batch Prrediction
+
+### Batch Prediction
 <img width="1864" height="762" alt="image" src="https://github.com/user-attachments/assets/51af777e-4e2a-41f0-a180-94bf1f200be8" />
+
 ### Model Comparison
 <img width="1856" height="860" alt="image" src="https://github.com/user-attachments/assets/3eca8d84-0d42-4a14-aff0-916d16fb2a58" />
 
