@@ -153,8 +153,18 @@ We prioritize **Recall** and **ROC-AUC** over accuracy for fraud detection:
 
 ## 🖥️ Screenshots
 
-> Add screenshots of your running app here after launching it locally.
-> You can use: Dashboard page, Single Transaction page, Model Comparison page.
+### Dashboard
+<img width="1873" height="873" alt="image" src="https://github.com/user-attachments/assets/f410f47c-24b8-4d7b-ae58-161b4ca8f3a6" />
+### Single Transaction
+<img width="1535" height="762" alt="image" src="https://github.com/user-attachments/assets/8b61e981-0376-429f-ab29-e472501b2581" />
+### Batch Prrediction
+<img width="1864" height="762" alt="image" src="https://github.com/user-attachments/assets/51af777e-4e2a-41f0-a180-94bf1f200be8" />
+### Model Comparison
+<img width="1856" height="860" alt="image" src="https://github.com/user-attachments/assets/3eca8d84-0d42-4a14-aff0-916d16fb2a58" />
+
+
+
+
 
 ---
 
@@ -177,7 +187,7 @@ This project is licensed under the MIT License — feel free to use, modify, and
 ## 🙋 Author
 
 **Kavya**
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+- GitHub: [@YOUR_USERNAME](https://github.com/Kavya649)
 
 ---
 
